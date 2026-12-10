@@ -1,0 +1,21 @@
+# Testowanie programu
+
+Projekt: System śledzenia wydajności pracowników taśmolinii
+
+ Test 1 – Uruchomienie programu
+Oczekiwany wynik: Program uruchamia się poprawnie i wyświetla menu główne.
+
+Test 2 – Dodawanie pracownika
+Oczekiwany wynik: Program pozwala wprowadzić dane pracownika i zapisuje je poprawnie.
+
+ Test 3 – Wyświetlanie pracowników
+Oczekiwany wynik: Program wyświetla listę wcześniej dodanych pracowników.
+
+ Test 4 – Nieprawidłowa opcja menu
+Oczekiwany wynik: Program informuje o błędnym wyborze i pozwala ponownie wybrać opcję.
+
+ Test 5 – Zakończenie programu
+Oczekiwany wynik: Program kończy działanie bez błędów.
+
+ Podsumowanie
+Przeprowadzone testy pozwalają sprawdzić podstawowe funkcje programu. Program powinien poprawnie obsługiwać dane pracowników, wyświetlać informacje oraz reagować na nieprawidłowe dane wejściowe.
